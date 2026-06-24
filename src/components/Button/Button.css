@@ -1,0 +1,104 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 20px;
+
+    border: none;
+    outline: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition:
+        background-color 0.25s ease,
+        transform 0.15s ease,
+        box-shadow 0.25s ease,
+        opacity 0.2s ease;
+}
+
+/* ==========================
+   Primary
+========================== */
+
+.btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+
+    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+/* ==========================
+   Secondary
+========================== */
+
+.btn-secondary {
+    background: #2d2d2d;
+    color: #ffffff;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background: #3b3b3b;
+    transform: translateY(-1px);
+}
+
+/* ==========================
+   Danger
+========================== */
+
+.btn-danger {
+    background: #dc2626;
+    color: #ffffff;
+
+    box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25);
+}
+
+.btn-danger:hover:not(:disabled) {
+    background: #b91c1c;
+    transform: translateY(-1px);
+
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
+}
+
+/* ==========================
+   Active
+========================== */
+
+.btn:active:not(:disabled) {
+    transform: scale(0.97);
+}
+
+/* ==========================
+   Disabled
+========================== */
+
+.btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ==========================
+   Focus
+========================== */
+
+.btn:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: 3px;
+}

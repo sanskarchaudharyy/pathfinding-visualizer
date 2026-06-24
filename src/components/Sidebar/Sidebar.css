@@ -1,0 +1,122 @@
+.sidebar {
+    width: 270px;
+    flex-shrink: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    padding: 22px;
+
+    background: var(--color-surface);
+    border: 1px solid var(--grid-border);
+    border-radius: 14px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.sidebar__title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-text);
+
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--grid-border);
+}
+
+.sidebar__section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar__section label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.sidebar__placeholder {
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 14px;
+
+    background: #1b2738;
+    border: 1px solid var(--grid-border);
+    border-radius: 8px;
+
+    color: var(--color-text-secondary);
+    font-size: 14px;
+
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.sidebar__placeholder:hover {
+    border-color: var(--color-primary);
+    background: #223046;
+}
+
+.sidebar__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 8px;
+}
+
+.sidebar__buttons .btn {
+    width: 100%;
+}
+
+.sidebar__stats {
+    margin-top: auto;
+
+    padding: 18px;
+
+    background: #1f2937;
+    border: 1px solid var(--grid-border);
+    border-radius: 12px;
+
+    color: var(--color-text);
+
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03);
+}
+
+.sidebar__stats h3 {
+    margin-bottom: 16px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    color: var(--color-text);
+}
+
+.stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 8px 0;
+
+    font-size: 15px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.stat:last-child {
+    border-bottom: none;
+}
+
+.stat strong {
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+@media (max-width: 992px) {
+    .sidebar {
+        width: 100%;
+    }
+}

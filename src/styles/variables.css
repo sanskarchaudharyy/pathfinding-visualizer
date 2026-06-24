@@ -1,0 +1,38 @@
+:root {
+
+    /* Backgrounds */
+    --color-background: #0f172a;
+    --color-surface: #111827;
+
+    /* Text */
+    --color-text: #f8fafc;
+    --color-text-secondary: #94a3b8;
+
+    /* Grid */
+    --node-size: 28px;
+    --grid-border: #334155;
+
+    /* Nodes */
+    --color-empty: #1e293b;
+    --color-wall: #475569;
+
+    --color-start: #22c55e;
+    --color-end: #ef4444;
+
+    --color-visited: #3b82f6;
+    --color-path: #facc15;
+
+    /* Buttons */
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+
+    --secondary: #374151;
+    --secondary-hover: #4b5563;
+
+    --danger: #dc2626;
+    --danger-hover: #b91c1c;
+
+    /* Others */
+    --radius: 8px;
+    --transition: 0.2s ease;
+}

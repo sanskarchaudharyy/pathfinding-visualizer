@@ -1,0 +1,48 @@
+/* Legend styles */.legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    flex-wrap: wrap;
+
+    margin: 18px 0 10px;
+}
+
+.legend__item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.legend__box {
+    width: 18px;
+    height: 18px;
+
+    border-radius: 4px;
+    border: 1px solid var(--grid-border);
+}
+
+.legend__box.start {
+    background: var(--color-start);
+}
+
+.legend__box.end {
+    background: var(--color-end);
+}
+
+.legend__box.wall {
+    background: var(--color-wall);
+}
+
+.legend__box.visited {
+    background: #3b82f6;
+}
+
+.legend__box.path {
+    background: #facc15;
+}

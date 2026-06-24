@@ -1,0 +1,25 @@
+.grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: fit-content;
+    max-width: 100%;
+
+    margin: 20px auto;
+
+    user-select: none;
+    overflow-x: auto;
+
+    transition: all 0.2s ease;
+}
+
+.grid-row {
+    display: flex;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        margin: 12px auto;
+    }
+}
